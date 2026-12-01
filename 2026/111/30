@@ -1,4 +1,4 @@
-#生成3D空间内的闪烁星星动画
+#3D空间内的闪烁星星动画
 %matplotlib auto
 import numpy as np
 import matplotlib.pyplot as plt
